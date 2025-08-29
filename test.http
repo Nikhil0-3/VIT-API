@@ -1,0 +1,42 @@
+### Test GET endpoint (you already saw this working)
+GET http://localhost:3000/bfhl
+
+###
+
+### Test POST endpoint - Example A
+POST http://localhost:3000/bfhl
+Content-Type: application/json
+
+{
+    "data": ["a", "1", "334", "4", "R", "$"]
+}
+
+###
+
+### Test POST endpoint - Example B
+POST http://localhost:3000/bfhl
+Content-Type: application/json
+
+{
+    "data": ["2", "a", "y", "4", "&", "-", "*", "5", "92", "b"]
+}
+
+###
+
+### Test POST endpoint - Example C
+POST http://localhost:3000/bfhl
+Content-Type: application/json
+
+{
+    "data": ["A", "ABcD", "DOE"]
+}
+
+git init
+git add .
+git commit -m "Initial commit - VIT BFHL API"
+git branch -M main
+git remote add origin https://github.com/Nikhil0-3/VIT-API.git
+git push -u origin main
+
+git config --global user.email "nikhil.030305@gmail.com"
+git config --global user.name "Nikhil0-3"
