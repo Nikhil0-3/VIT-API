@@ -31,12 +31,4 @@ Content-Type: application/json
     "data": ["A", "ABcD", "DOE"]
 }
 
-git init
-git add .
-git commit -m "Initial commit - VIT BFHL API"
-git branch -M main
-git remote add origin https://github.com/Nikhil0-3/VIT-API.git
-git push -u origin main
 
-git config --global user.email "nikhil.030305@gmail.com"
-git config --global user.name "Nikhil0-3"
